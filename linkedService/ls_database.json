@@ -1,0 +1,17 @@
+{
+	"name": "ls_database",
+	"type": "Microsoft.DataFactory/factories/linkedservices",
+	"properties": {
+		"annotations": [],
+		"type": "AzureSqlDatabase",
+		"typeProperties": {
+			"server": "dfproservermuhib.database.windows.net",
+			"database": "dfproserver",
+			"encrypt": "optional",
+			"trustServerCertificate": false,
+			"authenticationType": "SQL",
+			"userName": "muhibadmin",
+			"encryptedCredential": "ew0KICAiVmVyc2lvbiI6ICIyMDE3LTExLTMwIiwNCiAgIlByb3RlY3Rpb25Nb2RlIjogIktleSIsDQogICJTZWNyZXRDb250ZW50VHlwZSI6ICJQbGFpbnRleHQiLA0KICAiQ3JlZGVudGlhbElkIjogIkRBVEFGQUNUT1JZQDIzQ0UwREM5LTI1NEItNDMyMC04NkFELTM2OEE3N0UyQzgyMV81NTU5YjYzYy0wZGZjLTQ3YmUtYmVlNC02ODJkNTgwNjY0N2EiDQp9"
+		}
+	}
+}

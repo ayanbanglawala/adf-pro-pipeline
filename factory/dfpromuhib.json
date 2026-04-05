@@ -1,0 +1,9 @@
+{
+	"name": "dfpromuhib",
+	"location": "centralindia",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "23a4f51a-f0ac-49ce-b969-47bdd9737ab6",
+		"tenantId": "1515ef80-3c68-42cf-b34c-4cf28a0b5040"
+	}
+}
